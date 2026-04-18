@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_circle_teal.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/circle_teal.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/layout_activity_order_details.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/layout/activity_order_details.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_stat_card.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_stat_card.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_stat_card_teal.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_stat_card_teal.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_red_solid.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_red_solid.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_input.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_badge_delivered.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/badge_delivered.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_teal_pill.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_teal_pill.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_green.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_green.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_red_outline.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_red_outline.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_card.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_progress_bar_teal.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/progress_bar_teal.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/layout_activity_delivery_list.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/layout/activity_delivery_list.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_teal.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_teal.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_login_field_focused.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_login_field_focused.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_badge_pending.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/badge_pending.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_field_selector.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_field_selector.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/layout_item_order_item.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/layout/item_order_item.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_outline_dark.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_outline_dark.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_fail_outline.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_fail_outline.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_qty_chip.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_qty_chip.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.polarscoop.driver.app-main-34:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_circle_dot.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/circle_dot.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_badge_failed.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/badge_failed.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_login_field.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_login_field.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_fail_card.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_fail_card.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/layout_activity_login.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_btn_gold.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/btn_gold.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_login_card.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_login_card.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/layout_item_delivery.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/layout/item_delivery.xml"
+    },
+    {
+        "merged": "com.polarscoop.driver.app-merged_res-32:/drawable_bg_card_header.xml.flat",
+        "source": "com.polarscoop.driver.app-main-34:/drawable/bg_card_header.xml"
+    }
+]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Polar Scoop</string>
+    <string name="tagline">Driver Portal</string>
+    <string name="hint_driver_id">Driver ID</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">SIGN IN</string>
+    <string name="label_todays_route">TODAY\'S ROUTE</string>
+    <string name="label_stops">stops</string>
+    <string name="label_complete">complete</string>
+    <string name="label_order_items">ORDER MANIFEST</string>
+    <string name="btn_delivered">Mark Delivered</string>
+    <string name="btn_failed">Mark Failed</string>
+    <string name="btn_confirm_failed">Confirm Failed</string>
+    <string name="status_pending">PENDING</string>
+    <string name="status_delivered">DELIVERED</string>
+    <string name="status_failed">FAILED</string>
+    <string name="err_invalid_credentials">Incorrect Driver ID or password</string>
+    <string name="err_fill_fields">Please fill in all fields</string>
+    <string name="logout">Sign Out</string>
+    <string name="delivery_address">DELIVERY ADDRESS</string>
+    <string name="order_ref">ORDER REF</string>
+</resources>

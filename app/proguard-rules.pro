@@ -1,0 +1,5 @@
+-keep class com.polarscoop.driver.models.** { *; }
+-keep class com.polarscoop.driver.database.** { *; }
+-keep class com.polarscoop.driver.activities.** { *; }
+-dontwarn androidx.**
+-keep class androidx.** { *; }
